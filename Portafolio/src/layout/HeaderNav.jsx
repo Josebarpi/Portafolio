@@ -6,7 +6,7 @@ export const HeaderNav = () => {
     <header className='header'>
       <div className='logo'>
         <span>C</span>
-        <h3>orado Desarrollador Web</h3>
+        <h3>jbarpi Desarrollador Web</h3>
       </div>
 
       <nav>
